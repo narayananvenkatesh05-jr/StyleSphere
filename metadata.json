@@ -1,0 +1,6 @@
+{
+  "name": "StyleSphere Boutique",
+  "description": "Elegant luxury fashion catalog with interactive AI Stylist, custom drapes, and AI Fashion Atelier Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
